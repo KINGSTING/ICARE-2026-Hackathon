@@ -1,0 +1,14 @@
+"TABLE 9.7 Mortality: Ten Leading Causes, Number (by Sex), and Rates: 2021 to 2023 (Rate per 100,000 population)"
+"Diseases","2021 Total","2021 Male","2021 Female","2021 Rate","2022 Total","2022 Male","2022 Female","2022 Rate","2023 Total","2023 Male","2023 Female","2023 Rate"
+"1. Ischaemic heart diseases",155775,89485,66290,141,124110,72702,51408,111,129300,76103,53197,115
+"2. Cerebrovascular diseases",85904,48760,37144,78,68726,38997,29729,62,69722,39709,30013,62
+"3. COVID-19 Virus identified",79423,42988,36435,72,..,..,..,..,..,..,..,..
+"4. Neoplasms",69541,32096,37445,63,69433,31403,38030,62,74042,33275,40767,66
+"5. Diabetes mellitus",55636,27442,28194,51,42766,21530,21236,38,43964,22056,21908,39
+"6. Hypertensive diseases",48647,25897,22750,44,38897,20825,18072,35,38962,20727,18235,35
+"7. Pneumonia",38152,19486,18666,35,34101,17423,16678,31,44079,22392,21687,39
+"8. COVID-19 Virus not identified",33349,18590,14759,30,..,..,..,..,..,..,..,..
+"9. Chronic lower respiratory diseases",24976,17580,7396,23,22645,15820,6825,20,25512,18055,7457,23
+"10. Remainder of diseases of the genitourinary system",23309,14145,9164,21,18969,11149,7820,17,20320,12431,7889,18
+"11. Other heart diseases",..,..,..,..,21433,11331,10102,19,21337,11483,9854,19
+"12. Respiratory tuberculosis",..,..,..,..,19245,13641,5604,17,22661,15816,6845,20
